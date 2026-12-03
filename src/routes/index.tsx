@@ -18,7 +18,7 @@ const logo = "/media/alrashoud-logo.png";
 const house = "/media/najdi-house.jpg";
 const door = "/media/najdi-door.jpg";
 const lane = "/media/najdi-lane.jpg";
-const palmsHouse = "/media/najdi-palms-house.png";
+const palmsHouse = "/media/najdi-palms-house.webp";
 const historyImage = "/media/najdi-alley-tower.png";
 
 export const Route = createFileRoute("/")({
