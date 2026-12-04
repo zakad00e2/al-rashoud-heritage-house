@@ -796,6 +796,9 @@
   .content-section {
     padding: 32px 23px;
   }
+  .content-section.history-section {
+    padding-bottom: clamp(180px, 64vw, 512px);
+  }
   .history-section > .section-container {
     width: calc(100% - 46px);
   }

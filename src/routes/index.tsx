@@ -179,15 +179,18 @@ function Index() {
               ))}
             </div>
           </div>
-          <img
-            className="history-heritage-scene"
-            src="/media/heritage-scene-new.png"
-            alt=""
-            aria-hidden="true"
-            width={2172}
-            height={724}
-            loading="lazy"
-          />
+          <picture>
+            <source media="(max-width: 800px)" srcSet="/media/heritage-scene-mobile.png" />
+            <img
+              className="history-heritage-scene"
+              src="/media/heritage-scene-new.png"
+              alt=""
+              aria-hidden="true"
+              width={2172}
+              height={724}
+              loading="lazy"
+            />
+          </picture>
         </section>
         <section id="biography" className="content-section biography-section">
           <div className="section-container">
