@@ -172,7 +172,7 @@ function Index() {
         <div className="hero-ornament-strip hero-ornament-strip-featured" aria-hidden="true" />
         <section id="history" className="content-section history-section">
           <div className="section-container">
-            <SectionHeading title="تاريخ ونسب الأســـرة" subtitle="الجذور والانتماء" />
+            <SectionHeading title="تاريخ ونسـب الأســـرة" subtitle="الجذور والانتماء" />
             <div className="reading-column history-reading">
               {historyParagraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
