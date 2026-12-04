@@ -209,7 +209,7 @@ function Index() {
                   </div>
                   <div>
                     <dt>المكان</dt>
-                    <dd>بلدة اليمامة · محافظة الخـرج</dd>
+                    <dd>بلدة اليمامة · محـافـظة الـخـرج</dd>
                   </div>
                 </dl>
                 <div className="biography-children">
