@@ -19,7 +19,6 @@ const house = "/media/najdi-house.jpg";
 const door = "/media/najdi-door.jpg";
 const lane = "/media/najdi-lane.jpg";
 const palmsHouse = "/media/najdi-palms-house.webp";
-const historyImage = "/media/najdi-alley-tower.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -151,11 +150,12 @@ function Index() {
           />
           <div className="hero-shade" />
           <div className="hero-content">
-            <Ornament />
-            <p className="hero-eyebrow">جذور راسخة، وإرث يمتدّ عبر الأجيال</p>
-            <h1>أسرة الرشود</h1>
+            <h1>أســـــرة الرشـــود</h1>
+            <p className="hero-subtitle">
+              جـــــــــــــــــــــــــذور راسخـــــــــــــــــــــــــــــــــة،<br /> وإرث يمتـــــــــــــدّ عبر الأجيـــــــال
+            </p>
             <p className="hero-location">
-              <MapPin size={17} /> بلدة اليمامة · محافظة الخرج
+              <MapPin size={17} /> بلــدة اليمامــة · محافظــة الخــرج
             </p>
           </div>
           <div className="hero-bottom">
@@ -169,33 +169,23 @@ function Index() {
             <span>المملكة العربية السعودية</span>
           </div>
         </section>
-        <div className="hero-ornament-strip" aria-hidden="true" />
+        <div className="hero-ornament-strip hero-ornament-strip-featured" aria-hidden="true" />
         <section id="history" className="content-section history-section">
           <div className="section-container">
-            <SectionHeading title="تاريخ ونسب الأسرة" subtitle="الجذور والانتماء" />
+            <SectionHeading title="تاريخ ونسب الأســـرة" subtitle="الجذور والانتماء" />
             <div className="reading-column history-reading">
               {historyParagraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
-            <div className="lineage-strip">
-              <span>آل رشود</span>
-              <i />
-              <span>الأجاودة</span>
-              <i />
-              <span>الغوانم</span>
-              <i />
-              <span>زعب</span>
-              <i />
-              <span>بنو سليم</span>
-            </div>
           </div>
           <img
-            className="history-landscape"
-            src={historyImage}
-            alt="زقاق قرية تراثية ببرج طيني ونخيل"
-            width={1942}
-            height={809}
+            className="history-heritage-scene"
+            src="/media/heritage-scene-new.png"
+            alt=""
+            aria-hidden="true"
+            width={2172}
+            height={724}
             loading="lazy"
           />
         </section>
@@ -251,9 +241,6 @@ function Index() {
             </div>
           </div>
         </section>
-        <div className="section-divider">
-          <Ornament />
-        </div>
         <section id="documents" className="content-section">
           <div className="section-container">
             <SectionHeading title="الوثائق والمخطوطات" subtitle="شواهد من الذاكرة" />

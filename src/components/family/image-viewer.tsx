@@ -36,8 +36,9 @@ export function ImageViewer({
       }}
     >
       <Dialog.Portal>
-        <Dialog.Overlay className="archive-overlay" />
+        <Dialog.Overlay className="archive-overlay" data-lenis-prevent />
         <Dialog.Content
+          data-lenis-prevent
           aria-describedby={undefined}
           className="archive-viewer"
           dir="rtl"

@@ -1,55 +1,28 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
+@import "lenis/dist/lenis.css";
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 
 @font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-300.otf") format("opentype");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-400.otf") format("opentype");
+  font-family: "Sakkal Kitab";
+  src: url("/media/sakkal-kitab-regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-500.otf") format("opentype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-600.otf") format("opentype");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-700.otf") format("opentype");
+  font-family: "Sakkal Kitab";
+  src: url("/media/sakkal-kitab-bold.ttf") format("truetype");
   font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Graphik Arabic";
-  src: url("/media/graphik-arabic-900.otf") format("opentype");
-  font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 
 @theme inline {
-  --font-sans: "Graphik Arabic", sans-serif;
-  --font-display: "Graphik Arabic", sans-serif;
-  --font-body: "Graphik Arabic", sans-serif;
+  --font-sans: "Sakkal Kitab", sans-serif;
+  --font-display: "Sakkal Kitab", sans-serif;
+  --font-body: "Sakkal Kitab", sans-serif;
   --radius-sm: 2px;
   --radius-md: 4px;
   --radius-lg: 6px;
@@ -100,7 +73,6 @@
     border-color: var(--border);
   }
   html {
-    scroll-behavior: smooth;
     scroll-padding-top: 77px;
   }
   body {
@@ -143,16 +115,9 @@
 }
 .site-header:not(.scrolled) .brand-mark {
   background-color: var(--hero-foreground);
-  opacity: 0.82;
 }
-.site-header:not(.scrolled) .desktop-nav a {
-  color: var(--hero-foreground);
-  opacity: 0.82;
-}
-.site-header:not(.scrolled) .desktop-nav a:hover {
-  color: var(--hero-foreground);
-  opacity: 1;
-}
+.site-header:not(.scrolled) .desktop-nav a,
+.site-header:not(.scrolled) .desktop-nav a:hover,
 .site-header:not(.scrolled) .mobile-menu-button {
   color: var(--hero-foreground);
 }
@@ -281,16 +246,22 @@
   color: var(--hero-foreground);
   opacity: 0.75;
 }
-.hero-eyebrow {
-  margin-top: 18px;
-  font-size: 13px;
-  font-weight: 300;
-}
 .hero-content h1 {
   font-size: 76px;
   font-weight: 400;
-  margin: 5px 0 10px;
+  margin: 5px 0 2px;
   line-height: 1.5;
+}
+.hero-subtitle,
+.hero-location {
+  position: relative;
+  top: -12px;
+}
+.hero-subtitle {
+  margin-bottom: 12px;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 300;
+  line-height: 1.6;
 }
 .hero-location {
   display: flex;
@@ -311,6 +282,9 @@
   font-size: 10px;
   opacity: 1;
   text-shadow: var(--hero-text-shadow);
+}
+.hero-bottom > span {
+  font-size: 15px;
 }
 .hero-bottom span:last-child {
   text-align: left;
@@ -341,6 +315,9 @@
   background-size: auto 100%;
   background-position: center;
 }
+.hero-ornament-strip-featured {
+  height: 60px;
+}
 .section-container {
   max-width: 1000px;
   margin: auto;
@@ -354,12 +331,12 @@
   margin-bottom: 22px;
 }
 .section-eyebrow {
-  font-size: 11px;
+  font-size: 16px;
   color: var(--muted-foreground);
   margin-bottom: 5px;
 }
 .section-heading h2 {
-  font-size: 28px;
+  font-size: 36px;
   font-weight: 500;
   margin-bottom: 10px;
 }
@@ -385,51 +362,29 @@
   font-size: 24px;
   font-weight: 300;
 }
-.lineage-strip {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 22px;
-  margin-bottom: 55px;
-  padding-top: 15px;
-  border-top: 1px solid var(--border);
-  font-size: 17px;
-  color: var(--burgundy);
-}
-.lineage-strip i {
-  width: 7px;
-  height: 7px;
-  border: 1px solid var(--primary);
-  transform: rotate(45deg);
-}
 .content-section.history-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding-inline: 0;
+  padding-top: calc(clamp(75px, 8vw, 110px) - 40px);
+  padding-bottom: calc(clamp(110px, 20vw, 220px) + 40px);
 }
 .history-section > .section-container {
+  position: relative;
+  z-index: 1;
   width: calc(100% - 60px);
 }
-.history-landscape {
+.history-heritage-scene {
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+  left: 50%;
   display: block;
   width: 100%;
   height: auto;
-  margin: 22px auto 0;
-}
-.section-divider {
-  max-width: 1184px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  padding: 0 30px;
-}
-.section-divider:before,
-.section-divider:after {
-  content: "";
-  height: 1px;
-  flex: 1;
-  background: var(--border);
+  transform: translateX(-50%);
+  pointer-events: none;
 }
 .biography-section .section-heading .ornament {
   display: none;
@@ -575,6 +530,7 @@
   font-size: 21px;
   font-weight: 300;
 }
+.biography-section,
 .gallery-section {
   background: var(--secondary);
   border-block: 1px solid var(--border);
@@ -829,22 +785,13 @@
   }
   .hero-content h1 {
     font-size: 48px;
-    margin: 8px 0 10px;
-  }
-  .hero-eyebrow {
-    font-size: 10px;
+    margin-top: 8px;
   }
   .hero-location {
     font-size: 12px;
   }
   .hero-bottom {
-    right: 22px;
-    left: 22px;
-    font-size: 8px;
-    gap: 12px;
-  }
-  .hero-bottom-cta span {
-    font-size: 10px;
+    display: none;
   }
   .content-section {
     padding: 32px 23px;
@@ -852,8 +799,11 @@
   .history-section > .section-container {
     width: calc(100% - 46px);
   }
+  .section-eyebrow {
+    font-size: 14px;
+  }
   .section-heading h2 {
-    font-size: 23px;
+    font-size: 30px;
   }
   .section-heading {
     margin-bottom: 18px;
@@ -934,11 +884,6 @@
     height: 27px;
     top: 9px;
     left: 9px;
-  }
-  .lineage-strip {
-    font-size: 13px;
-    gap: 12px;
-    margin-bottom: 34px;
   }
   .empty-news {
     font-size: 19px;
