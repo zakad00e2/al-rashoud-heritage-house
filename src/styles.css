@@ -819,7 +819,7 @@
     line-height: 1.4;
   }
   .history-reading p:first-child {
-    font-size: 21px;
+    font-size: 19px;
   }
   .biography-ledger {
     grid-template-columns: 1fr;
