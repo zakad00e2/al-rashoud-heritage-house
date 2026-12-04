@@ -784,7 +784,7 @@
     padding-bottom: 188px;
   }
   .hero-content h1 {
-    font-size: 48px;
+    font-size: clamp(52px, 14vw, 64px);
     margin-top: 8px;
   }
   .hero-location {
