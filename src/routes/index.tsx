@@ -155,7 +155,7 @@ function Index() {
               جـــــــــــــــــــــــــذور راسخـــــــــــــــــــــــــــــــــة،<br /> وإرث يمتـــــــــــــدّ عبر الأجيـــــــال
             </p>
             <p className="hero-location">
-              <MapPin size={17} /> بلــدة اليمامــة · محافظــة الخــرج
+              <MapPin size={17} /> بلــدة اليمامــة · محـــافظــة الخــرج
             </p>
           </div>
           <div className="hero-bottom">
@@ -180,10 +180,10 @@ function Index() {
             </div>
           </div>
           <picture>
-            <source media="(max-width: 800px)" srcSet="/media/heritage-scene-mobile.png" />
+            <source media="(max-width: 800px)" srcSet="/media/heritage-scene-mobile-tradition.png" />
             <img
               className="history-heritage-scene"
-              src="/media/heritage-scene-new.png"
+              src="/media/heritage-scene-desktop-desert.png"
               alt=""
               aria-hidden="true"
               width={2172}
@@ -209,7 +209,7 @@ function Index() {
                   </div>
                   <div>
                     <dt>المكان</dt>
-                    <dd>بلدة اليمامة · محـافـظة الـخـرج</dd>
+                    <dd>بلدة اليمامة · محافـظة الـخـرج</dd>
                   </div>
                 </dl>
                 <div className="biography-children">
