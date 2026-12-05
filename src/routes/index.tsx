@@ -180,7 +180,7 @@ function Index() {
             </div>
           </div>
           <picture>
-            <source media="(max-width: 800px)" srcSet="/media/heritage-scene-mobile-desert.png" />
+            <source media="(max-width: 800px)" srcSet="/media/heritage-scene-mobile-sahara.png" />
             <img
               className="history-heritage-scene"
               src="/media/heritage-scene-desktop-desert.png"
