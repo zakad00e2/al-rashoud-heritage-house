@@ -804,7 +804,7 @@
     padding-bottom: calc(clamp(180px, 64vw, 512px) - 24px - 6.38vw);
   }
   .history-heritage-scene {
-    bottom: calc(12px - 6.38vw);
+    bottom: calc(24px - 6.38vw);
   }
   .history-section > .section-container {
     width: calc(100% - 46px);
